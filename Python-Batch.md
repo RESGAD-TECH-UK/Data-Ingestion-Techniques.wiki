@@ -133,6 +133,7 @@ After saving, the function returns the DataFrame, allowing further use in our pr
 ### **The main Function**
 
 ```python
+data = generate_sample_data()
 def main():
     whole_data = []
     for batch in process_data(data, batch_size):
