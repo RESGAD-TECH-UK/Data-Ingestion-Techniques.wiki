@@ -2,4 +2,5 @@
 - [[Data Ingestion]]
 - [[Data Ingestion: Batch Mode|Batch]]
 - [[Data Ingestion: Batch: Python|Python Batch]]
+- [[Data Ingestion: Streaming: Python|Python Streaming]]
 - [[Data Ingestion: Batch: SQL|SQL Batch]]
