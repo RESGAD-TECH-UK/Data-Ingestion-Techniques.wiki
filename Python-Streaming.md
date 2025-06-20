@@ -1,22 +1,22 @@
-## **1. Title**
+## **Title**
 
 **Prototype: Real-Time Energy Consumption Tracker**
 
 ---
 
-## **2. Purpose**
+## **Purpose**
 
 This prototype simulates real-time energy consumption monitoring for household devices. It is intended to demonstrate basic stream processing capabilities, data aggregation, and simple visualization as a foundation for more complex energy monitoring systems.
 
 ---
 
-## **3. Problem Statement**
+## **Problem Statement**
 
 As energy consumption increases and sustainability becomes a priority, there is a growing need for real-time energy usage tracking at the device level. This prototype aims to provide a lightweight framework to simulate and visualize such usage.
 
 ---
 
-## **4. Design Overview**
+## **Design Overview**
 
 ### **Components**
 
@@ -30,7 +30,7 @@ As energy consumption increases and sustainability becomes a priority, there is 
 
 ---
 
-## **5. Code Summary**
+## **Code Summary**
 
 ```python
 import random
@@ -66,7 +66,7 @@ def process_stream(run_time_seconds):
 
 ---
 
-## **6. Design Decisions**
+## **Design Decisions**
 
 * **Streaming via Generator:** Simulates continuous data input instead of batch processing.
 * **Bar Chart for Visualization:** Chosen for its simplicity and clarity in showing totals.
@@ -74,7 +74,7 @@ def process_stream(run_time_seconds):
 
 ---
 
-## **7. Trade-offs**
+## **Trade-offs**
 
 | Decision              | Pros                       | Cons                                                    |
 | --------------------- | -------------------------- | ------------------------------------------------------- |
@@ -84,7 +84,7 @@ def process_stream(run_time_seconds):
 
 ---
 
-## **8. Future Work**
+## **Future Work**
 
 * Add persistent storage (e.g., SQLite or AWS Timestream)
 * Support for real-time dashboards (e.g., `Plotly Dash`, `Bokeh`)
@@ -93,7 +93,7 @@ def process_stream(run_time_seconds):
 
 ---
 
-## **9. Conclusion**
+## **Conclusion**
 
 This prototype demonstrates a foundation for real-time energy usage tracking, simulating live data and aggregating it for analysis. Future iterations should explore persistence, scale, and richer visualizations to align with production readiness.
 
